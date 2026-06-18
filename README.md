@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Mustafa! 👋
 
-<!--
-**Mustafa9116/Mustafa9116** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a passionate developer focused on data analysis, programming, and building clean digital solutions. 
 
-Here are some ideas to get you started:
+- 🚀 Currently working on data analytics dashboards
+- 📊 Learning advanced data analysis techniques and process mining
+- 💬 Ask me about Python, SQL, or Power BI
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Languages & Databases
+[![My Skills](https://skillicons.dev/icons?i=py,postgres)](https://skillicons.dev)
+
+### 💻 Frontend
+[![My Skills](https://skillicons.dev/icons?i=html,css)](https://skillicons.dev)
+
+### 🧰 Developer Tools & Analytics
+[![My Skills](https://skillicons.dev/icons?i=git,github,powerbi)](https://skillicons.dev)
+
+---
+
+### 🌐 Connect with Me
+[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mustafa-adnan-073952393/)
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://www.instagram.com/muhammad_mustafa911/)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mustafa123adnana@gmail.com)
+
+
